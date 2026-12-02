@@ -1,0 +1,5 @@
+{
+  "version": "0.0.4",
+  "url": "https://refresh.rf.gd/refresh/firmware/latest.bin",
+  "notes": "Fix supporting https and http url call and version controll"
+}
